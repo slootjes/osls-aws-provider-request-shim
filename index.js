@@ -42,6 +42,7 @@ class OslsLegacyAwsRequestPlugin {
             CognitoIdentityProvider: { package: '@aws-sdk/client-cognito-identity-provider', client: 'CognitoIdentityProviderClient' },
             SESV2: { package: '@aws-sdk/client-sesv2', client: 'SESv2Client' },
             EC2: { package: '@aws-sdk/client-ec2', client: 'EC2Client' },
+            DynamoDB: { package: '@aws-sdk/client-dynamodb', client: 'DynamoDBClient' },
         };
 
         provider.request = async function(service, method, params) {
